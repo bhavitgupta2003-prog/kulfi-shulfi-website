@@ -28,7 +28,7 @@
     header.className = "site-header";
     header.innerHTML =
       '<div class="container nav">' +
-      '<a class="brand" href="index.html" aria-label="Kulfi Shulfi home"><img src="assets/img/brand/logo.jpg" alt="" width="52" height="52"><span>Kulfi Shulfi</span></a>' +
+      '<a class="brand" href="index.html" aria-label="Kulfi Shulfi home"><img src="assets/img/brand/logo.png" alt="" width="74" height="58"><span>Kulfi Shulfi</span></a>' +
       '<button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>' +
       '<ul class="nav-links" id="nav-links">' +
       links.map(function (l) {
@@ -57,8 +57,8 @@
       .map(function (s) { return '<a href="' + esc(C[s[0]]) + '" target="_blank" rel="noopener" aria-label="' + s[0] + '">' + s[1] + "</a>"; }).join("");
     footer.innerHTML =
       '<div class="container"><div class="footer-grid">' +
-      '<div class="foot-brand"><img src="assets/img/brand/logo.jpg" alt="Kulfi Shulfi logo" width="72" height="72" loading="lazy">' +
-      "<p>Bringing back the taste of traditional kulfi, one bite at a time.</p>" +
+      '<div class="foot-brand"><img src="assets/img/brand/logo.png" alt="Kulfi Shulfi logo" width="122" height="96" loading="lazy">' +
+      "<p>Hand-crafted kulfi from slow-churned rabdi. Bringing back the taste of traditional kulfi, one bite at a time.</p>" +
       (soc ? '<div class="socials">' + soc + "</div>" : "") + "</div>" +
       '<div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="kulfis.html">Our Kulfis</a></li><li><a href="stores.html">Store Locator</a></li></ul></div>' +
       '<div><h4>Work with us</h4><ul><li><a href="business.html">Business Enquiries</a></li><li><a href="business.html#enquiry">Partner With Us</a></li><li><a href="careers.html">Careers</a></li></ul></div>' +
@@ -80,15 +80,12 @@
   });
   $$("[data-flavour-count]").forEach(function (el) { el.textContent = (KS[el.getAttribute("data-flavour-count")] || []).length; });
 
-  // Home flavour strip: picks from the stick range by name
-  var strip = $("[data-strip]");
-  if (strip) {
-    var want = ["Kesar Pista", "Chilli Guava", "Gulkand", "Paan", "Blackcurrant", "Mango", "Death by Chocolate", "Litchi", "Tender Coconut", "Strawberry"];
-    var picks = want.map(function (n) { return (KS.stick || []).filter(function (p) { return p.name === n; })[0]; }).filter(Boolean);
-    strip.innerHTML = picks.map(function (p) {
-      return '<a class="tile" href="kulfis.html#stick" style="text-decoration:none"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + ' kulfi" width="1000" height="667" loading="lazy"><span>' + esc(p.name) + "</span></a>";
+  // Client logos (edit KS.clients in data.js). No logo file? The name is shown as text.
+  $$("[data-clients]").forEach(function (el) {
+    el.innerHTML = (KS.clients || []).map(function (c) {
+      return '<div class="client reveal">' + (c.logo ? '<img src="' + esc(c.logo) + '" alt="' + esc(c.name) + '" loading="lazy">' : '<span class="client-name">' + esc(c.name) + "</span>") + "</div>";
     }).join("");
-  }
+  });
 
   // Protein coming soon
   var soon = $("[data-protein]");

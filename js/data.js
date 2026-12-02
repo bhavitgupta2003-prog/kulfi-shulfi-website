@@ -89,6 +89,16 @@ window.KS = {
     { name: "Death by Chocolate",image: "assets/img/family/death-by-chocolate.jpg",desc: "" }
   ],
 
+  /* ---------- CLIENTS ("Trusted by") ----------
+     name : brand name (picture's alt text, or shown as text if there is no logo)
+     logo : path to the logo image, or "" to show the name as text.
+     Only list brands you have permission to show. */
+  clients: [
+    { name: "Sheraton Grand Bangalore Hotel at Brigade Gateway", logo: "assets/img/clients/sheraton-grand.jpg" },
+    { name: "Hilton Garden Inn Bengaluru Embassy Manyata Business Park", logo: "assets/img/clients/hilton-garden-inn.jpg" },
+    { name: "NOICE", logo: "" }   // add the official logo file path here when you have it
+  ],
+
   /* Coming soon — protein kulfis. Set image to a photo path when you have one. */
   protein: [
     { name: "Malai",       image: "" },
