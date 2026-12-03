@@ -64,7 +64,7 @@
       '<div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="kulfis.html">Our Kulfis</a></li><li><a href="stores.html">Store Locator</a></li></ul></div>' +
       '<div><h4>Work with us</h4><ul><li><a href="business.html">Business Enquiries</a></li><li><a href="business.html#enquiry">Partner With Us</a></li><li><a href="careers.html">Careers</a></li></ul></div>' +
       "<div><h4>Contact</h4><ul>" + contact.join("") + "</ul></div></div>" +
-      '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + " Kulfi Shulfi. All rights reserved.</span><span>Real milk. Real fruits. Natural ingredients.</span></div></div>";
+      '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + " Kulfi Shulfi. All rights reserved.</span></div></div>";
   }
 
   /* ---------- Product cards ---------- */
