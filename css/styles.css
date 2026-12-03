@@ -401,3 +401,7 @@ body{background:var(--bg);color:var(--ink)}
 .cat-nav{background:rgba(17,10,14,.94)}
 .pill{background:rgba(247,148,29,.16);color:var(--orange)}
 .pillar .num{color:var(--orange)}
+
+.hero-single{grid-template-columns:1fr}
+.hero-single .s1 img{aspect-ratio:1/1;max-height:560px;width:100%;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.hero-single .shot{background:transparent}
