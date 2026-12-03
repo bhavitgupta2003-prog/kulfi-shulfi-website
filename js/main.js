@@ -59,7 +59,7 @@
     footer.innerHTML =
       '<div class="container"><div class="footer-grid">' +
       '<div class="foot-brand"><img src="assets/img/brand/logo.png" alt="Kulfi Shulfi logo" width="122" height="96" loading="lazy">' +
-      "<p>Hand-crafted kulfi from slow-churned rabdi. Bringing back the taste of traditional kulfi, one bite at a time.</p>" +
+      "<p>Bringing back the taste of traditional kulfi, one bite at a time.</p>" +
       (soc ? '<div class="socials">' + soc + "</div>" : "") + "</div>" +
       '<div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="kulfis.html">Our Kulfis</a></li><li><a href="stores.html">Store Locator</a></li></ul></div>' +
       '<div><h4>Work with us</h4><ul><li><a href="business.html">Business Enquiries</a></li><li><a href="business.html#enquiry">Partner With Us</a></li><li><a href="careers.html">Careers</a></li></ul></div>' +
