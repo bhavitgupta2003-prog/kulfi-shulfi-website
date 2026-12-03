@@ -407,3 +407,7 @@ body{background:var(--bg);color:var(--ink)}
 .hero-single .shot{background:transparent}
 
 .hero-single .s1 img{aspect-ratio:4/3;max-height:none}
+
+/* Square corners on all images; show hero photo uncropped */
+img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-frame img,.photo-frame,.photo-frame img,.nf-fig,.nf-fig img,.cat-card,.cat-card .img,.product,.product .img,.client,.hero-collage .shot{border-radius:0 !important}
+.hero-single .s1 img{aspect-ratio:auto;height:auto}
