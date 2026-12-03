@@ -1,8 +1,8 @@
 /* ============ Kulfi Shulfi — styles (professional edition) ============ */
 :root{
   --magenta:#D1175C; --magenta-dark:#A60F48; --magenta-soft:#FBE8EF;
-  --yellow:#F2B3C9; --gold:#B8892B; --teal:#0FA59A; --orange:#F58220;
-  --bg:#FCEFF3; --bg-alt:#F8DDE6; --white:#fff;
+  --yellow:#F7941D; --gold:#B8892B; --teal:#0FA59A; --orange:#F58A07;
+  --bg:#FFF7EE; --bg-alt:#FDEBD6; --white:#fff;
   --cream:var(--bg); --cream-2:var(--bg-alt);
   --ink:#241219; --ink-2:#5E4C56; --plum:#2A1420;
   --line:rgba(36,18,25,.12);
@@ -318,3 +318,23 @@ textarea{min-height:140px;resize:vertical}
 .usp,.cat-card,.product,.pillar,.store{background:#fff}
 .story-item h3{font-size:1.05rem;letter-spacing:.12em}
 .site-footer h4{color:rgba(255,255,255,.55)}
+
+/* ---- Brand orange (from the shop signboard) ---- */
+.btn-yellow,.hero .btn-yellow{background:var(--orange);color:var(--ink)}
+.btn-yellow:hover,.hero .btn-yellow:hover{background:#E07A00;color:var(--ink)}
+.cta-band{background:var(--orange);color:var(--ink)}
+.cta-band h2{color:var(--ink)}
+.cta-band p{color:rgba(36,18,25,.82)}
+.cta-band .btn-primary{background:var(--plum);color:#fff}
+.cta-band .btn-primary:hover{background:#000}
+.page-head{border-bottom-color:var(--orange)}
+.site-footer{border-top:4px solid var(--orange)}
+.site-footer h4{color:var(--orange)}
+.story-item .ring{border-color:var(--orange)}
+.nav-links .cta a{background:var(--orange);color:var(--ink)}
+.nav-links .cta a:hover{background:#E07A00;color:var(--ink)}
+.eyebrow{color:var(--magenta)}
+.hero{border-bottom:4px solid var(--orange)}
+.product .tag,.cat-card .more{color:var(--magenta)}
+.sig span{border-bottom:3px solid transparent}
+.sig:hover span{color:var(--magenta)}
