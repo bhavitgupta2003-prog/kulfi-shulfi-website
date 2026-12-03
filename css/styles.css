@@ -338,3 +338,22 @@ textarea{min-height:140px;resize:vertical}
 .product .tag,.cat-card .more{color:var(--magenta)}
 .sig span{border-bottom:3px solid transparent}
 .sig:hover span{color:var(--magenta)}
+
+/* ---- Photo tiles with overlaid words ---- */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:700px){.tiles{grid-template-columns:1fr;gap:16px}}
+.tile{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;background:var(--plum)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,18,25,.62),rgba(36,18,25,0) 62%)}
+.tile.right::after{background:linear-gradient(270deg,rgba(36,18,25,.62),rgba(36,18,25,0) 62%)}
+.tile figcaption{position:absolute;z-index:1;top:50%;translate:0 -50%;left:clamp(20px,4vw,48px);font-family:var(--font-head);font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:.06em;line-height:1.3;font-size:clamp(1.1rem,2.2vw,1.9rem);max-width:60%}
+.tile.right figcaption{left:auto;right:clamp(20px,4vw,48px);text-align:right}
+/* ---- Ingredient story, large editorial ---- */
+.story{position:relative;background:var(--bg-alt);padding-bottom:clamp(120px,14vw,190px);overflow:hidden}
+.section .story-title{font-size:clamp(2.1rem,4.6vw,3.4rem);letter-spacing:.04em;margin-bottom:0}
+.story-grid{margin-top:clamp(40px,6vw,72px)}
+.story-item .ring{width:98px;height:98px;border-width:2.5px;border-color:var(--orange);color:var(--magenta);margin-bottom:22px}
+.story-item .ring svg{width:46px;height:46px}
+.story-item h3{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:.06em;margin-bottom:.6em}
+.story-item p{max-width:38ch;font-size:1.02rem;line-height:1.75}
+.story-wave{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(70px,10vw,140px);display:block}
