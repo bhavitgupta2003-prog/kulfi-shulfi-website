@@ -1,7 +1,7 @@
 /* ============ Kulfi Shulfi — styles (professional edition) ============ */
 :root{
   --magenta:#D1175C; --magenta-dark:#A60F48; --magenta-soft:#FBE8EF;
-  --yellow:#F7B72A; --gold:#B8892B; --teal:#0FA59A; --orange:#F58220;
+  --yellow:#F2B3C9; --gold:#B8892B; --teal:#0FA59A; --orange:#F58220;
   --bg:#FBF8F3; --bg-alt:#F3EEE7; --white:#fff;
   --cream:var(--bg); --cream-2:var(--bg-alt);
   --ink:#241219; --ink-2:#5E4C56; --plum:#2A1420;
@@ -287,3 +287,21 @@ textarea{min-height:140px;resize:vertical}
   .reveal{opacity:1;transform:none;transition:none}
   *{transition-duration:.01ms!important}
 }
+
+/* ---- Ingredient story (numbered) ---- */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:52px;text-align:center}
+@media(max-width:800px){.story-grid{grid-template-columns:1fr;gap:36px}}
+.story-item .ring{width:76px;height:76px;border-radius:50%;border:2px solid var(--magenta);display:grid;place-items:center;margin:0 auto 18px;color:var(--magenta)}
+.story-item .ring svg{width:32px;height:32px}
+.story-item h3{font-size:1.15rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.5em}
+.story-item p{color:var(--ink-2);margin:0 auto;max-width:34ch;font-size:.98rem}
+/* ---- Signature kulfis ---- */
+.sig-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;text-align:left}
+@media(max-width:1000px){.sig-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.sig-grid{gap:14px}}
+.sig{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);transition:box-shadow .3s,border-color .3s}
+.sig:hover{box-shadow:var(--shadow-lg);border-color:transparent}
+.sig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sig span{display:block;padding:14px 16px 16px;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem}
+.sig small{display:block;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-top:2px}
+.sig-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
