@@ -462,3 +462,17 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .cta-band h2,.cta-band p{color:#fff}
 .cta-band .btn-primary{background:#fff;color:#2A1420}
 .pill{background:#FFE3D3;color:#A60F48}
+
+/* ================= Pale sand theme (overrides light orange) ================= */
+:root{
+  --bg:#F7EDE0; --bg-alt:#EFE0CC; --white:#FFFFFF;
+  --ink:#2A1420; --ink-2:#6A5649;
+  --line:rgba(42,20,32,.14);
+  --magenta-soft:#F5E3D8;
+}
+.site-header{background:rgba(247,237,224,.94)}
+.hero{background:radial-gradient(ellipse at 78% 18%,#FDF7EE 0%,var(--bg) 65%)}
+.cat-nav{background:rgba(247,237,224,.96)}
+.story-wave path:nth-child(1){fill:#FBF5EC}.story-wave path:nth-child(2){fill:var(--bg)}
+.mango-frame{background:#EFE0CC}
+.pill{background:#F5E3D8;color:#A60F48}
