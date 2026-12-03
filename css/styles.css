@@ -476,3 +476,5 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .story-wave path:nth-child(1){fill:#FBF5EC}.story-wave path:nth-child(2){fill:var(--bg)}
 .mango-frame{background:#EFE0CC}
 .pill{background:#F5E3D8;color:#A60F48}
+.tile{aspect-ratio:2/1;overflow:hidden}
+.tile img{height:100%;object-fit:cover}
