@@ -478,3 +478,17 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .pill{background:#F5E3D8;color:#A60F48}
 .tile{aspect-ratio:2/1;overflow:hidden}
 .tile img{height:100%;object-fit:cover}
+
+/* ================= Blush ivory theme (overrides pale sand) ================= */
+:root{
+  --bg:#FFF3EE; --bg-alt:#FBE6DE; --white:#FFFFFF;
+  --ink:#2A1420; --ink-2:#6A5258;
+  --line:rgba(42,20,32,.13);
+  --magenta-soft:#FBE3E6;
+}
+.site-header{background:rgba(255,243,238,.94)}
+.hero{background:radial-gradient(ellipse at 78% 18%,#FFFAF7 0%,var(--bg) 65%)}
+.cat-nav{background:rgba(255,243,238,.96)}
+.story-wave path:nth-child(1){fill:#FFF9F6}.story-wave path:nth-child(2){fill:var(--bg)}
+.mango-frame{background:#FBE6DE}
+.pill{background:#FBE3E6;color:#A60F48}
