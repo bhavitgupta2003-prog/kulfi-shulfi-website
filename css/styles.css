@@ -405,3 +405,5 @@ body{background:var(--bg);color:var(--ink)}
 .hero-single{grid-template-columns:1fr}
 .hero-single .s1 img{aspect-ratio:1/1;max-height:560px;width:100%;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-lg)}
 .hero-single .shot{background:transparent}
+
+.hero-single .s1 img{aspect-ratio:4/3;max-height:none}
