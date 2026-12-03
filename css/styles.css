@@ -443,3 +443,22 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .nav-links .cta a,.nav-links .cta a:hover{color:#1A0A10}
 .cta-band .eyebrow,.soon .eyebrow{color:#1A0A10}
 .sig span{color:var(--ink)}
+
+/* ================= Light orange theme (overrides the pink one) ================= */
+:root{
+  --bg:#FFEEDB; --bg-alt:#FFDFBA; --white:#FFFFFF;
+  --ink:#2A1420; --ink-2:#6B5448;
+  --line:rgba(42,20,32,.14);
+  --magenta-soft:#FFE3D3;
+}
+.site-header{background:rgba(255,238,219,.93)}
+.hero{background:radial-gradient(ellipse at 78% 18%,#FFF8EE 0%,var(--bg) 65%)}
+.cat-nav{background:rgba(255,238,219,.96)}
+.story-wave path:nth-child(1){fill:#FFF6EA}.story-wave path:nth-child(2){fill:var(--bg)}
+.mango-frame{background:#FFDFBA}
+.btn-yellow,.hero .btn-yellow,.nav-links .cta a{background:#E8780A;color:#fff}
+.btn-yellow:hover,.hero .btn-yellow:hover,.nav-links .cta a:hover{background:#C96500;color:#fff}
+.cta-band{background:linear-gradient(120deg,#D1175C,#A60F48);color:#fff}
+.cta-band h2,.cta-band p{color:#fff}
+.cta-band .btn-primary{background:#fff;color:#2A1420}
+.pill{background:#FFE3D3;color:#A60F48}
