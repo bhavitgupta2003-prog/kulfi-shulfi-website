@@ -2,7 +2,7 @@
 :root{
   --magenta:#D1175C; --magenta-dark:#A60F48; --magenta-soft:#FBE8EF;
   --yellow:#F2B3C9; --gold:#B8892B; --teal:#0FA59A; --orange:#F58220;
-  --bg:#FBF8F3; --bg-alt:#F3EEE7; --white:#fff;
+  --bg:#FCEFF3; --bg-alt:#F8DDE6; --white:#fff;
   --cream:var(--bg); --cream-2:var(--bg-alt);
   --ink:#241219; --ink-2:#5E4C56; --plum:#2A1420;
   --line:rgba(36,18,25,.12);
@@ -264,7 +264,7 @@ textarea{min-height:140px;resize:vertical}
 
 /* Footer */
 .site-footer{background:var(--plum);color:rgba(255,255,255,.78);padding:80px 0 28px}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr;gap:36px}
 @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
 .site-footer h4{color:#fff;font-family:var(--font-body);font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
@@ -301,7 +301,20 @@ textarea{min-height:140px;resize:vertical}
 @media(max-width:520px){.sig-grid{gap:14px}}
 .sig{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);transition:box-shadow .3s,border-color .3s}
 .sig:hover{box-shadow:var(--shadow-lg);border-color:transparent}
-.sig img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sig img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .sig span{display:block;padding:14px 16px 16px;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem}
 .sig small{display:block;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-top:2px}
 .sig-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
+
+/* ---- Editorial look: tinted page, spaced uppercase serif titles ---- */
+.section h2,.cta-band h2{font-size:clamp(1.5rem,2.8vw,2.1rem);letter-spacing:.07em;text-transform:uppercase;font-weight:600}
+.section .eyebrow{letter-spacing:.22em}
+.sig{background:transparent;border:0;border-radius:0;text-align:center}
+.sig:hover{box-shadow:none}
+.sig img{border-radius:var(--radius);transition:transform .4s}
+.sig:hover img{transform:translateY(-4px)}
+.sig span{padding:16px 0 0;letter-spacing:.1em;text-transform:uppercase;font-size:.95rem}
+.sig small{margin-top:4px;letter-spacing:.14em;font-size:.7rem}
+.usp,.cat-card,.product,.pillar,.store{background:#fff}
+.story-item h3{font-size:1.05rem;letter-spacing:.12em}
+.site-footer h4{color:rgba(255,255,255,.55)}
