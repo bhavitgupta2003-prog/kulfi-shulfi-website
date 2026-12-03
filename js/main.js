@@ -50,6 +50,7 @@
     var contact = [];
     if (C.email) contact.push('<li><a href="mailto:' + esc(C.email) + '">' + esc(C.email) + "</a></li>");
     if (C.phone) contact.push('<li><a href="tel:' + esc(C.phone.replace(/\s/g, "")) + '">' + esc(C.phone) + "</a></li>");
+    if (C.phone2) contact.push('<li><a href="tel:' + esc(C.phone2.replace(/\s/g, "")) + '">' + esc(C.phone2) + "</a></li>");
     if (C.address) contact.push("<li>" + esc(C.address) + "</li>");
     if (!contact.length) contact.push('<li class="muted-note">Contact details coming soon.</li>');
     var soc = [["instagram", "IG"], ["facebook", "FB"], ["youtube", "YT"], ["linkedin", "in"], ["whatsapp", "WA"]]
