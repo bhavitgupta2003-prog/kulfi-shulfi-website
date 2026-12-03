@@ -64,7 +64,7 @@
       '<div><h4>Our Kulfis</h4><ul><li><a href="kulfis.html#stick">Stick Kulfis</a></li><li><a href="kulfis.html#slice">Slice Kulfis</a></li><li><a href="kulfis.html#family">Family Kulfis</a></li><li><a href="kulfis.html#protein">Protein Kulfis (Soon)</a></li></ul></div>' +
       '<div><h4>Work with us</h4><ul><li><a href="business.html">Business Enquiries</a></li><li><a href="business.html#enquiry">Partner With Us</a></li></ul></div>' +
       "<div><h4>Contact</h4><ul>" + contact.join("") + "</ul></div></div>" +
-      '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + " Kulfi Shulfi. All rights reserved.</span></div></div>";
+      '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + " Kulfi Shulfi. All rights reserved.</span><span>Images are for representation purposes only.</span></div></div>";
   }
 
   /* ---------- Product cards ---------- */

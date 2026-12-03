@@ -342,12 +342,8 @@ textarea{min-height:140px;resize:vertical}
 /* ---- Photo tiles with overlaid words ---- */
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:700px){.tiles{grid-template-columns:1fr;gap:16px}}
-.tile{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;background:var(--plum)}
-.tile img{width:100%;height:100%;object-fit:cover;display:block}
-.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,18,25,.62),rgba(36,18,25,0) 62%)}
-.tile.right::after{background:linear-gradient(270deg,rgba(36,18,25,.62),rgba(36,18,25,0) 62%)}
-.tile figcaption{position:absolute;z-index:1;top:50%;translate:0 -50%;left:clamp(20px,4vw,48px);font-family:var(--font-head);font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:.06em;line-height:1.3;font-size:clamp(1.1rem,2.2vw,1.9rem);max-width:60%}
-.tile.right figcaption{left:auto;right:clamp(20px,4vw,48px);text-align:right}
+.tile{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;background:var(--plum)}
+.tile img{width:100%;height:auto;display:block}
 /* ---- Ingredient story, large editorial ---- */
 .story{position:relative;background:var(--bg-alt);padding-bottom:clamp(120px,14vw,190px);overflow:hidden}
 .section .story-title{font-size:clamp(2.1rem,4.6vw,3.4rem);letter-spacing:.04em;margin-bottom:0}
@@ -357,3 +353,51 @@ textarea{min-height:140px;resize:vertical}
 .story-item h3{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:.06em;margin-bottom:.6em}
 .story-item p{max-width:38ch;font-size:1.02rem;line-height:1.75}
 .story-wave{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(70px,10vw,140px);display:block}
+
+/* ================= Cinematic dark theme ================= */
+:root{
+  --bg:#110A0E; --bg-alt:#190E14; --white:#21131A;
+  --ink:#F6EDE3; --ink-2:#B9A8AE; --plum:#0A0508;
+  --line:rgba(255,255,255,.11);
+  --magenta-soft:rgba(209,23,92,.18);
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35);
+  --shadow-lg:0 2px 4px rgba(0,0,0,.4),0 28px 56px rgba(0,0,0,.5);
+}
+body{background:var(--bg);color:var(--ink)}
+.site-header{background:rgba(17,10,14,.88);border-bottom-color:var(--line)}
+.nav-links a{color:var(--ink)}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--orange)}
+.nav-links .cta a,.nav-links .cta a:hover{color:#1A0A10}
+.menu-btn{background:var(--white);border-color:var(--line)}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{background:var(--ink)}
+.eyebrow{color:var(--orange)}
+.hero{background:radial-gradient(ellipse at 75% 20%,#2A1420 0%,var(--bg) 62%);border-bottom:0}
+.hero h1,h1,h2,h3{color:var(--ink)}
+.hero h1 em,h1 em{color:var(--orange)}
+.hero .btn-ghost,.btn-ghost{border-color:rgba(255,255,255,.45);color:var(--ink)}
+.hero .btn-ghost:hover,.btn-ghost:hover{background:var(--ink);color:#1A0A10}
+.btn-yellow,.hero .btn-yellow,.btn-yellow:hover,.hero .btn-yellow:hover{color:#1A0A10}
+.usp,.cat-card,.product,.pillar,.store,.sig,.form-card,.empty{background:var(--white)}
+.cat-card .count{background:rgba(17,10,14,.85);color:var(--ink)}
+.client{background:#fff}
+.story{background:var(--bg-alt)}
+.story-wave path:nth-child(1){fill:#0E070B}.story-wave path:nth-child(2){fill:#110A0E}
+.section.alt{background:var(--bg-alt)}
+.cta-band{background:linear-gradient(120deg,#E8780A,#F7941D);color:#1A0A10}
+.cta-band h2,.cta-band p{color:#1A0A10}
+.cta-band .btn-primary{background:#1A0A10;color:#fff}
+.mango-frame{background:#21131A}
+.search input,input[type=text],input[type=email],input[type=tel],select,textarea{background:var(--white);color:var(--ink);border-color:var(--line)}
+.page-head{background:linear-gradient(180deg,#1E0F17,#110A0E)}
+.site-footer{background:var(--plum)}
+.nf-credit,.rep-note{color:var(--ink-2)}
+/* Cinematic banners and tiles */
+.banner{margin:0;padding:0;background:#000;line-height:0}
+.banner img{width:100%;height:auto;display:block}
+.tiles-sec{padding-top:clamp(40px,6vw,80px)}
+.tile{box-shadow:var(--shadow);border-radius:10px}
+.tiles{gap:14px}
+.rep-note{font-size:.78rem;letter-spacing:.04em;text-align:center;margin:22px 0 0}
+.cat-nav{background:rgba(17,10,14,.94)}
+.pill{background:rgba(247,148,29,.16);color:var(--orange)}
+.pillar .num{color:var(--orange)}
