@@ -644,3 +644,4 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .hero-carousel .s-family .hs-photo img{object-position:100% center}
 .hero-carousel .slide .hs-copy .btn-yellow{background:var(--orange);color:#fff}
 .hero-carousel .hs-title{margin-bottom:20px}
+.hero-carousel .hs-title,.hero-carousel .hs-copy h1{margin-bottom:30px}
