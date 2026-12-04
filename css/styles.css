@@ -614,3 +614,8 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
   .hero-static .hs-photo{height:320px}
   .hero-static .slide:not(:first-child) img{object-fit:cover}
 }
+
+/* Compact hero height (undo the taller version) */
+@media(min-width:901px){
+.hero-static{height:clamp(440px,56vh,600px)}
+}
