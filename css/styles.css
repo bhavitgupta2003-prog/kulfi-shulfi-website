@@ -720,3 +720,12 @@ body[data-page="business"] #clients{padding-top:0}
 /* Business: background shade changes section to section, like the home page */
 body[data-page="business"] #clients{padding-top:clamp(40px,5vw,68px)}
 body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
+
+/* Business: pan-India distribution */
+.dist-stats{display:flex;justify-content:center;align-items:stretch;gap:0;margin-top:40px;flex-wrap:wrap}
+.dist-stats>div{padding:6px clamp(24px,4vw,64px);text-align:center;display:flex;flex-direction:column;justify-content:center}
+.dist-stats>div+div{border-left:1px solid rgba(42,20,32,.18)}
+.dist-stats strong{font-family:var(--serif,inherit);font-size:clamp(40px,5vw,64px);line-height:1;color:var(--magenta)}
+.dist-stats>div:last-child strong{font-size:clamp(18px,1.8vw,24px);letter-spacing:.14em;text-transform:uppercase;line-height:1.4;color:var(--plum)}
+.dist-stats span{margin-top:8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6b5560)}
+@media(max-width:700px){.dist-stats>div+div{border-left:0;border-top:1px solid rgba(42,20,32,.18);margin-top:14px;padding-top:14px}}
