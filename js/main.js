@@ -205,6 +205,9 @@
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
     function start() { stop(); timer = setInterval(function () { show(i + 1); }, 3000); }
     dots.forEach(function (d, k) { d.addEventListener("click", function () { show(k); start(); }); });
+    var pv = $(".car-arrow.prev", car), nx = $(".car-arrow.next", car);
+    if (pv) pv.addEventListener("click", function () { show(i - 1); start(); });
+    if (nx) nx.addEventListener("click", function () { show(i + 1); start(); });
     car.addEventListener("mouseenter", stop);
     car.addEventListener("mouseleave", start);
     document.addEventListener("visibilitychange", function () { if (document.hidden) { stop(); } else { start(); } });

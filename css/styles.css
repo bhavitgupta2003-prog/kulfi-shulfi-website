@@ -551,3 +551,27 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .hero-photo-bg .container{padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px)}
 .hero-photo{width:min(60%,1150px);object-position:left center}
 }
+
+/* ---- Split hero: photo left, solid brand panel right ---- */
+.herosplit{display:grid;grid-template-columns:1.15fr 1fr;min-height:clamp(480px,62vh,660px);background:var(--magenta-dark)}
+.hs-photo{position:relative;overflow:hidden;background:#2A1420}
+.hs-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;display:block}
+.hs-note{position:absolute;left:20px;bottom:14px;z-index:2;font-size:.78rem;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.hs-panel{display:flex;align-items:center;background:linear-gradient(135deg,#C3134F 0%,#8E0C3A 100%);color:#fff}
+.hs-copy{padding:clamp(28px,5vw,80px);max-width:640px}
+.hs-eyebrow{display:block;font-size:.76rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#FFD9A0;margin-bottom:20px}
+.hs-copy h1{color:#fff;font-size:clamp(2rem,3.6vw,3.3rem);line-height:1.12;text-transform:uppercase;letter-spacing:.01em;margin:0 0 20px}
+.hs-copy h1 span{display:block;color:#FFB84D}
+.hs-copy p{color:rgba(255,255,255,.9);font-size:1.1rem;max-width:34ch;margin:0 0 28px}
+.hs-copy .btn-yellow{background:var(--orange);color:#fff}
+.hs-copy .btn-yellow:hover{background:#E07A00;color:#fff}
+.hs-ghost{background:transparent;border:2px solid #fff;color:#fff}
+.hs-ghost:hover{background:#fff;color:var(--magenta-dark)}
+@media(max-width:900px){.herosplit{grid-template-columns:1fr;min-height:0}.hs-photo{height:300px}.hs-panel{order:2}}
+.herosplit + .banner{margin-top:0}
+
+/* Carousel arrows */
+.car-arrow{position:absolute;top:50%;translate:0 -50%;z-index:3;width:48px;height:64px;border:0;background:rgba(0,0,0,.28);color:#fff;font-size:1.5rem;line-height:1;cursor:pointer;transition:background .2s}
+.car-arrow:hover{background:rgba(209,23,92,.85)}
+.car-arrow.prev{left:0}.car-arrow.next{right:0}
+@media(max-width:600px){.car-arrow{width:36px;height:48px;font-size:1.1rem}}
