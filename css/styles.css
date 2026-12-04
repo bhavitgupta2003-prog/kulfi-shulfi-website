@@ -597,3 +597,20 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 @media(max-width:900px){
 .hero-carousel .slide:not(:first-child) img{object-fit:contain}
 }
+
+/* ---- Static headline panel + rotating photos on the left ---- */
+.hero-static{min-height:0;height:clamp(500px,calc(100svh - var(--header-h)),760px)}
+.hero-static .hs-photo{position:relative;overflow:hidden;background:#000}
+.hero-static .slides{position:absolute;inset:0;aspect-ratio:auto;height:100%}
+.hero-static .slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-static .slide:nth-child(2) img{object-position:0% center;transform:scale(1.18);transform-origin:left center}
+.hero-static .slide:nth-child(3) img{object-position:100% center}
+.hero-static .hs-photo img{position:absolute}
+.hero-static .dots{bottom:16px}
+.hero-static .hs-note{z-index:3}
+.hero-static .car-arrow.next{right:0}
+@media(max-width:900px){
+  .hero-static{height:auto}
+  .hero-static .hs-photo{height:320px}
+  .hero-static .slide:not(:first-child) img{object-fit:cover}
+}
