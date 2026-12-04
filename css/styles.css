@@ -545,3 +545,9 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .hero-photo-bg{min-height:calc(100vh - var(--header-h));min-height:calc(100svh - var(--header-h))}
 .hero + .banner{margin-top:0}
 @media(max-width:900px){.hero-photo-bg{min-height:0}}
+/* Hero: balanced proportions on very large/tall screens (no big empty bands above/below the text) */
+@media(min-width:901px){
+.hero-photo-bg{min-height:clamp(560px,calc(100svh - var(--header-h)),800px)}
+.hero-photo-bg .container{padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px)}
+.hero-photo{width:min(60%,1150px);object-position:left center}
+}
