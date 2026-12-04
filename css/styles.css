@@ -756,3 +756,6 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 /* Category nav: no filled box on the active tab, bold magenta text with an underline bar */
 .cat-nav a,.cat-nav a.active{background:transparent;border-radius:0;padding:10px 14px}
 .cat-nav a.active{color:var(--magenta);font-weight:800;box-shadow:inset 0 -3px 0 var(--magenta)}
+
+/* Authentic slide: one shade darker for a more natural look */
+.hero-carousel .s-authentic .hs-photo img{filter:brightness(.82) saturate(.95) contrast(1.04)}
