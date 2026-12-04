@@ -708,3 +708,6 @@ body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;obje
 .custom-note{max-width:900px}
 .custom-note p{max-width:760px}
 @media(max-width:800px){.pillars.two .pillar{padding:20px 4px}}
+
+/* Business enquiry band: full width, sits flush above the footer */
+#enquiry.cta-wide{margin-top:clamp(40px,5vw,80px);margin-bottom:0}
