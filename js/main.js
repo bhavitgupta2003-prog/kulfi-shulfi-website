@@ -77,14 +77,18 @@
   }
 
   /* ---------- Product cards ---------- */
-  function productCard(p, tag) {
-    return '<article class="product reveal"><div class="img">' + (p.image ? '<img src="' + esc(bust(p.image)) + '" alt="' + esc(p.name) + '" width="1000" height="667" loading="lazy">' : '<span class="no-photo">Photo coming soon</span>') + "</div>" +
+  var BADGES = {
+    sugarfree: '<span class="badge-sym sf" title="Sugar free"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="11" height="11" rx="2"/><path d="M5 11h11M9 7v4"/><path d="M3 3l18 18" stroke-width="2.4"/></svg><b>Sugar Free</b></span>',
+    protein: '<span class="badge-sym pr" title="Protein"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9v6M5 6v12M19 6v12M22 9v6M5 12h14"/></svg><b>Protein</b></span>'
+  };
+  function productCard(p, tag, badge) {
+    return '<article class="product reveal"><div class="img">' + (badge && BADGES[badge] ? BADGES[badge] : "") + (p.image ? '<img src="' + esc(bust(p.image)) + '" alt="' + esc(p.name) + '" width="1000" height="667" loading="lazy">' : '<span class="no-photo">Photo coming soon</span>') + "</div>" +
       '<div class="body"><h3>' + esc(p.name) + "</h3>" + (p.desc ? "<p>" + esc(p.desc) + "</p>" : "") + (tag ? '<span class="tag">' + esc(tag) + "</span>" : "") + "</div></article>";
   }
   $$("[data-products]").forEach(function (el) {
     var key = el.getAttribute("data-products");
     var list = KS[key] || [];
-    el.innerHTML = list.map(function (p) { return productCard(p, key === "protein" ? "Coming soon" : ""); }).join("");
+    el.innerHTML = list.map(function (p) { return productCard(p, key === "protein" ? "Coming soon" : "", key === "sugarfree" || key === "protein" ? key : ""); }).join("");
     var c = document.querySelector('[data-count="' + key + '"]');
     if (c) c.textContent = list.length + (list.length === 1 ? " flavour" : " flavours");
   });

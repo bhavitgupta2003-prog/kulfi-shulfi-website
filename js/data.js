@@ -108,9 +108,9 @@ window.KS = {
 
   /* Coming soon — protein kulfis. Set image to a photo path when you have one. */
   protein: [
-    { name: "Malai Protein Kulfi",       image: "" },
-    { name: "Kesar Pista Protein Kulfi", image: "" },
-    { name: "Chocolate Protein Kulfi",   image: "" }
+    { name: "Malai Protein Kulfi",       image: "assets/img/stick/malai.jpg" },
+    { name: "Kesar Pista Protein Kulfi", image: "assets/img/stick/kesar-pista.jpg" },
+    { name: "Chocolate Protein Kulfi",   image: "assets/img/stick/chocolate.jpg" }
   ],
 
   /* ---------- 3. STORES ----------

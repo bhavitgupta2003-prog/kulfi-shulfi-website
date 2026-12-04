@@ -874,3 +874,13 @@ body[data-page="kulfis"] .banner-split .hs-title{margin-bottom:0}
 /* Phones: carousel arrows sit on the photo, not over the heading text */
 @media(max-width:900px){.hero-carousel .car-arrow{top:96px;transform:none}}
 @media(min-width:600px) and (max-width:900px){.hero-carousel .car-arrow{top:166px}}
+
+/* Symbol badges on sugar-free and protein kulfis */
+.product .img{position:relative}
+.badge-sym{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 8px;border-radius:999px;
+  background:rgba(255,255,255,.95);color:var(--magenta);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.badge-sym svg{width:20px;height:20px;flex:none}
+.badge-sym b{font-weight:800}
+.badge-sym.pr{color:#2A1420}
+/* keep sub-section heading style off the product card titles */
+.subsec .product h3{font-size:1.1rem;margin:0;color:inherit;letter-spacing:normal}
