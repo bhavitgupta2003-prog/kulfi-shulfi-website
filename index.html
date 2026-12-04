@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/img/brand/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=35">
+<link rel="stylesheet" href="css/styles.css?v=36">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Kulfi Shulfi","description":"Hand-crafted Indian kulfis made from slow-churned rabdi, with real milk, fruits and natural ingredients.","servesCuisine":"Indian"}</script>
 </head>
 <body data-page="home">
@@ -37,9 +37,13 @@
     </div>
   </section>
 
-  <!-- CINEMATIC BANNER -->
-  <section class="banner">
-    <img src="assets/img/cinema/comfort.jpg" alt="A little cold. A lot of comfort. Kulfi being unmoulded onto a brass plate" width="1700" height="756" loading="lazy">
+  <!-- CINEMATIC CAROUSEL -->
+  <section class="banner carousel" aria-roledescription="carousel" aria-label="Kulfi Shulfi moments">
+    <div class="slides">
+      <div class="slide is-active"><img src="assets/img/cinema/comfort.jpg" alt="A little cold. A lot of comfort. Kulfi being unmoulded onto a brass plate" width="1700" height="756"></div>
+      <div class="slide"><img src="assets/img/cinema/family.jpg" alt="Sweet moments are meant to be shared. A family enjoying kulfi together" width="1700" height="724"></div>
+    </div>
+    <div class="dots" role="tablist" aria-label="Choose slide"><button class="dot is-active" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button></div>
   </section>
 
   <!-- THE NOSTALGIA FACTORY -->
@@ -98,11 +102,6 @@
     <svg class="story-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70c120-40 240-40 360 0s240 40 360 0 240-40 360 0 240 40 360 0v50H0z" fill="#FFFDF8"/><path d="M0 90c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v30H0z" fill="#FFF7EE" opacity=".9"/></svg>
   </section>
 
-  <!-- CINEMATIC BANNER -->
-  <section class="banner">
-    <img src="assets/img/cinema/family.jpg" alt="Sweet moments are meant to be shared. A family enjoying kulfi together" width="1700" height="724" loading="lazy">
-  </section>
-
   <!-- FIND US -->
   <section class="section">
     <div class="container">
@@ -140,7 +139,7 @@
 </main>
 
 <footer id="site-footer"></footer>
-<script src="js/data.js?v=35"></script>
-<script src="js/main.js?v=35"></script>
+<script src="js/data.js?v=36"></script>
+<script src="js/main.js?v=36"></script>
 </body>
 </html>
