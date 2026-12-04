@@ -513,3 +513,19 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 @media(min-width:901px){
 .hero-photo{width:57%;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 8%,#000 42%);mask-image:linear-gradient(90deg,transparent 0,transparent 8%,#000 42%)}
 }
+
+/* ---- Full-bleed photo sections (Nostalgia, Partnerships) ---- */
+.bleed{position:relative;overflow:hidden;display:flex;align-items:center;min-height:clamp(520px,66vh,720px)}
+.bleed .container{position:relative;z-index:2;width:100%}
+.bleed-text{max-width:540px}
+.bleed.left .bleed-text{margin-left:auto}
+.bleed-photo{position:absolute;top:0;height:100%;width:52%;object-fit:cover;z-index:1;border-radius:0}
+.bleed.right .bleed-photo{right:0;object-position:center;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 6%,#000 42%);mask-image:linear-gradient(90deg,transparent 0,transparent 6%,#000 42%)}
+.bleed.left .bleed-photo{left:0;object-position:center;-webkit-mask-image:linear-gradient(270deg,transparent 0,transparent 6%,#000 42%);mask-image:linear-gradient(270deg,transparent 0,transparent 6%,#000 42%)}
+@media(max-width:900px){
+  .bleed{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-bottom:0}
+  .bleed .container{order:-1;padding-bottom:28px}
+  .bleed-text,.bleed.left .bleed-text{max-width:none;margin:0}
+  .bleed-photo,.bleed.right .bleed-photo,.bleed.left .bleed-photo{position:relative;width:100%;height:320px;
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%)}
+}
