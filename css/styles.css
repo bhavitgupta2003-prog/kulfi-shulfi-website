@@ -676,3 +676,8 @@ body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;obje
   .nav-links{position:absolute;inset:100% 0 auto 0;background:#F5911A}
   .nav-links a{color:var(--plum)}
 }
+
+/* Find-a-store band: full-width, no boxed card */
+.cta-wide{padding:0;margin-top:clamp(24px,4vw,56px)}
+.cta-wide .container{max-width:none;padding:0}
+.cta-wide .cta-band{border-radius:0;padding-block:clamp(40px,5vw,68px);padding-inline:max(var(--pad),calc((100vw - 1640px)/2 + 90px))}
