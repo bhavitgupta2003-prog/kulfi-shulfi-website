@@ -739,3 +739,13 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
   border:1px dashed rgba(42,20,32,.3);color:rgba(42,20,32,.45);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
 .dist-map img{width:100%;height:auto;display:block}
 @media(max-width:900px){.dist-grid{grid-template-columns:1fr}}
+
+/* Business: distribution with the India map image */
+.dist-grid{grid-template-columns:1fr 1.1fr}
+.dist-map{min-height:0;border:0;display:block}
+.dist-map img{mix-blend-mode:multiply;max-height:640px;width:auto;max-width:100%;margin-inline:auto}
+.dist-points{list-style:none;margin:28px 0 32px;padding:0;display:grid;gap:0}
+.dist-points li{padding:14px 0;border-top:1px solid rgba(42,20,32,.15);display:flex;flex-direction:column}
+.dist-points li:last-child{border-bottom:1px solid rgba(42,20,32,.15)}
+.dist-points strong{font-size:20px;color:var(--plum)}
+.dist-points span{font-size:15px;color:var(--muted,#6b5560);margin-top:2px}
