@@ -752,3 +752,7 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .dist-map img{mix-blend-mode:normal;
   -webkit-mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);
   -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+
+/* Category nav: no filled box on the active tab, bold magenta text with an underline bar */
+.cat-nav a,.cat-nav a.active{background:transparent;border-radius:0;padding:10px 14px}
+.cat-nav a.active{color:var(--magenta);font-weight:800;box-shadow:inset 0 -3px 0 var(--magenta)}
