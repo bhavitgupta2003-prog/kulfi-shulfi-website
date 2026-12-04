@@ -779,3 +779,14 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .store-split{align-items:start}
 .store-split .photo-frame{position:sticky;top:calc(var(--header-h,90px) + 24px)}
 @media(max-width:900px){.store-split .photo-frame{position:static}}
+
+/* Store locator: compact two-column list so every location sits next to the photo */
+.store-split{grid-template-columns:minmax(260px,.62fr) 1.5fr;align-items:center;max-width:1360px;gap:clamp(24px,4vw,56px)}
+.store-split .photo-frame{position:static;max-width:420px}
+.store-split .store-grid{grid-template-columns:repeat(2,1fr);gap:0 28px}
+.store-link{padding:12px 28px 12px 2px;gap:0}
+.store-link .sl-area{font-size:17px}
+.store-link .sl-addr{font-size:12.5px;line-height:1.4;margin-top:3px}
+.store-link .sl-go{width:16px}
+@media(max-width:1100px){.store-split{grid-template-columns:1fr}.store-split .photo-frame{margin-inline:auto}}
+@media(max-width:700px){.store-split .store-grid{grid-template-columns:1fr}}
