@@ -770,3 +770,9 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .store-link .sl-go{position:absolute;right:4px;top:50%;transform:translateY(-50%);color:var(--magenta);width:22px;transition:.2s}
 .store-link:not(.is-plain):hover{color:var(--magenta);padding-left:12px}
 .store-link:not(.is-plain):hover .sl-go{right:0}
+
+/* Store locator: shop photo on the left, areas on the right */
+.store-split{display:grid;grid-template-columns:minmax(280px,.8fr) 1.2fr;gap:clamp(32px,5vw,80px);align-items:center;max-width:1200px;margin-inline:auto}
+.store-split .photo-frame{max-width:460px;width:100%;margin:0 auto}
+.store-split .store-grid{grid-template-columns:1fr;max-width:none;margin:0}
+@media(max-width:900px){.store-split{grid-template-columns:1fr}}
