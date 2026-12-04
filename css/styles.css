@@ -815,3 +815,24 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 /* Clients: four logos in one row, two-by-two on smaller screens */
 .clients{grid-template-columns:repeat(4,1fr);gap:20px;max-width:1180px}
 @media(max-width:900px){.clients{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== Buttons: no boxes. Bold uppercase text link, underline bar and a sliding arrow ===== */
+.btn{background:transparent !important;border:0 !important;border-radius:0 !important;padding:6px 0 8px !important;
+  box-shadow:inset 0 -2px 0 currentColor !important;color:var(--magenta) !important;
+  font-weight:800;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;gap:10px;
+  transition:box-shadow .25s,color .25s,gap .25s}
+.btn::after{content:"\2192";font-size:1.15em;letter-spacing:0;transition:transform .25s}
+.btn:hover{box-shadow:inset 0 -4px 0 currentColor !important;background:transparent !important}
+.btn:hover::after{transform:translateX(5px)}
+.btn-row{gap:14px 36px;align-items:center}
+/* on dark and magenta panels */
+.hs-copy .btn,.page-head .btn,.hero .btn{color:#fff !important}
+.hs-copy .btn-yellow,.page-head .btn-yellow,.hero .btn-yellow{color:var(--yellow) !important}
+.hs-copy .btn.hs-ghost{opacity:.9}
+/* phone numbers in the enquiry band: plain, no arrow */
+.cta-band .btn{color:#fff !important;text-transform:none;letter-spacing:.02em;font-size:1.15rem}
+.cta-band .btn::after{display:none}
+.cta-band .btn-row{gap:14px 36px}
+/* secondary links on light sections */
+.btn-ghost{color:var(--plum) !important}
+.btn-ghost:hover{color:var(--magenta) !important}
