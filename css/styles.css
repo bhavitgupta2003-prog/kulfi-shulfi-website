@@ -653,3 +653,26 @@ body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;obje
 /* Tray photo one shade darker and a little richer */
 .hero-carousel .slide:first-child .hs-photo img{filter:brightness(.9) saturate(.9) contrast(1) sepia(.04)}
 .hero-carousel .s-family .hs-photo img{object-position:center 55%}
+
+/* ---- Announcement strip + scalloped brand header ---- */
+.announce{background:#3A1A26;color:#FDEBD6;overflow:hidden;white-space:nowrap;font-size:.92rem;line-height:1}
+.announce a{display:block;color:inherit;text-decoration:none;padding:11px 0}
+.announce-track{display:inline-flex;animation:announce-scroll 38s linear infinite}
+.announce-track span{padding:0 56px}
+.announce:hover .announce-track{animation-play-state:paused}
+@keyframes announce-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.announce-track{animation:none}}
+
+.site-header{background:#F5911A;border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none;overflow:visible}
+.site-header::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;pointer-events:none;
+  background:radial-gradient(circle at 50% 0,#F5911A 0,#F5911A 10px,transparent 10.5px) 0 0/26px 12px repeat-x}
+.nav-links a{color:var(--plum)}
+.nav-links a:hover{color:#fff}
+.nav-links a[aria-current="page"]{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.nav-links .cta a,.nav-links .cta a:hover{background:var(--magenta);color:#fff}
+.nav-links .cta a:hover{background:var(--magenta-dark)}
+.brand img{height:58px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.18))}
+@media(max-width:900px){
+  .nav-links{position:absolute;inset:100% 0 auto 0;background:#F5911A}
+  .nav-links a{color:var(--plum)}
+}

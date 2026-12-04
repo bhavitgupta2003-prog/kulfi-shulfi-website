@@ -35,6 +35,12 @@
         var cls = l[0] === "business" ? ' class="cta"' : "";
         return "<li" + cls + '><a href="' + l[1] + '"' + cur + ">" + l[2] + "</a></li>";
       }).join("") + "</ul></div>";
+    var msg = "Celebrate big with Kulfi Shulfi \u2013 contact us for special offers on bulk and party orders today!";
+    var bar = document.createElement("div");
+    bar.className = "announce";
+    bar.innerHTML = '<a href="business.html"><div class="announce-track">' +
+      [1, 2, 3, 4, 5, 6].map(function () { return "<span>" + msg + "</span>"; }).join("") + "</div></a>";
+    header.parentNode.insertBefore(bar, header);
     var btn = $(".menu-btn", header), nav = $("#nav-links", header);
     btn.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
