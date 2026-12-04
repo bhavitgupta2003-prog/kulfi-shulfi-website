@@ -716,3 +716,7 @@ body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;obje
 body[data-page="business"] main>.section{padding-block:clamp(40px,5vw,68px)}
 body[data-page="business"] #clients{padding-top:0}
 .custom-note{margin-top:48px;padding-top:36px}
+
+/* Business: background shade changes section to section, like the home page */
+body[data-page="business"] #clients{padding-top:clamp(40px,5vw,68px)}
+body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
