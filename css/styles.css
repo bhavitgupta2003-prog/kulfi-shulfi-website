@@ -623,7 +623,7 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 /* Buttons on the cinematic slides */
 .slide-cta{position:absolute;bottom:12%;z-index:3;display:flex;gap:14px;flex-wrap:wrap}
 .slide-cta.right{left:62%}
-.slide-cta.left{left:5%}
+.slide-cta.left{left:8.5%}
 .slide-cta .btn-yellow{background:var(--orange);color:#fff}
 .slide-cta .btn-yellow:hover{background:#E07A00;color:#fff}
 .slide-cta .hs-ghost{background:rgba(0,0,0,.25)}
