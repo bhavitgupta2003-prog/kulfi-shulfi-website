@@ -3,6 +3,9 @@
   "use strict";
   var KS = window.KS || { config: {}, stick: [], sugarfree: [], slice: [], family: [], protein: [], stores: [], jobs: [] };
   var C = KS.config || {};
+  /* cache-busting: reuse the ?v= number from this script tag so replaced photos show up straight away */
+  var VER = (((document.currentScript || {}).src || "").match(/[?&]v=(\d+)/) || [])[1] || "";
+  var bust = function (u) { return u && VER && u.indexOf("?") < 0 ? u + "?v=" + VER : u; };
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
@@ -75,7 +78,7 @@
 
   /* ---------- Product cards ---------- */
   function productCard(p, tag) {
-    return '<article class="product reveal"><div class="img">' + (p.image ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" width="1000" height="667" loading="lazy">' : '<span class="no-photo">Photo coming soon</span>') + "</div>" +
+    return '<article class="product reveal"><div class="img">' + (p.image ? '<img src="' + esc(bust(p.image)) + '" alt="' + esc(p.name) + '" width="1000" height="667" loading="lazy">' : '<span class="no-photo">Photo coming soon</span>') + "</div>" +
       '<div class="body"><h3>' + esc(p.name) + "</h3>" + (p.desc ? "<p>" + esc(p.desc) + "</p>" : "") + (tag ? '<span class="tag">' + esc(tag) + "</span>" : "") + "</div></article>";
   }
   $$("[data-products]").forEach(function (el) {
