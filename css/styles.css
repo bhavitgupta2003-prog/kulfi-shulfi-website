@@ -836,3 +836,11 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 /* secondary links on light sections */
 .btn-ghost{color:var(--plum) !important}
 .btn-ghost:hover{color:var(--magenta) !important}
+
+/* India map: transparent PNG, no edge fade needed */
+.dist-map img{-webkit-mask-image:none;mask-image:none;max-height:600px}
+
+/* Our Kulfis banner in the home-page format: photo left, magenta panel with live text right */
+body[data-page="kulfis"] .banner-split .herosplit{min-height:clamp(420px,56vh,600px)}
+body[data-page="kulfis"] .banner-split .hs-photo img{position:absolute;aspect-ratio:auto;object-position:center 60%}
+body[data-page="kulfis"] .banner-split .hs-title{margin-bottom:0}
