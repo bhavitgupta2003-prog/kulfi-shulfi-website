@@ -776,3 +776,6 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .store-split .photo-frame{max-width:460px;width:100%;margin:0 auto}
 .store-split .store-grid{grid-template-columns:1fr;max-width:none;margin:0}
 @media(max-width:900px){.store-split{grid-template-columns:1fr}}
+.store-split{align-items:start}
+.store-split .photo-frame{position:sticky;top:calc(var(--header-h,90px) + 24px)}
+@media(max-width:900px){.store-split .photo-frame{position:static}}
