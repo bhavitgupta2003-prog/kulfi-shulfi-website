@@ -36,6 +36,7 @@ window.KS = {
     { name: "Malai",             image: "assets/img/stick/malai.jpg",             desc: "" },
     { name: "Sugar-Free Malai",  image: "assets/img/stick/sugar-free-malai.jpg",  desc: "" },
     { name: "Kesar Pista",       image: "assets/img/stick/kesar-pista.jpg",       desc: "" },
+    { name: "Sugar-Free Kesar Pista", image: "assets/img/stick/kesar-pista.jpg", desc: "" },
     { name: "Kesar Badam",       image: "assets/img/stick/kesar-badam.jpg",       desc: "" },
     { name: "Pista",             image: "assets/img/stick/pista.jpg",             desc: "" },
     { name: "Gulkand",           image: "assets/img/stick/gulkand.jpg",           desc: "" },
