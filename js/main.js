@@ -1,7 +1,7 @@
 /* Kulfi Shulfi — shared behaviour: header/footer, rendering, forms, animations */
 (function () {
   "use strict";
-  var KS = window.KS || { config: {}, stick: [], slice: [], family: [], protein: [], stores: [], jobs: [] };
+  var KS = window.KS || { config: {}, stick: [], sugarfree: [], slice: [], family: [], protein: [], stores: [], jobs: [] };
   var C = KS.config || {};
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -67,7 +67,7 @@
       "<p>Bringing back the taste of traditional kulfi, one bite at a time.</p>" +
       (soc ? '<div class="socials">' + soc + "</div>" : "") + "</div>" +
       '<div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="kulfis.html">Our Kulfis</a></li><li><a href="stores.html">Store Locator</a></li></ul></div>' +
-      '<div><h4>Our Kulfis</h4><ul><li><a href="kulfis.html#stick">Stick Kulfis</a></li><li><a href="kulfis.html#family">Slice &amp; Family Packs</a></li><li><a href="kulfis.html#protein">Protein Kulfis (Soon)</a></li></ul></div>' +
+      '<div><h4>Our Kulfis</h4><ul><li><a href="kulfis.html#stick">Stick Kulfis</a></li><li><a href="kulfis.html#family">Slice &amp; Family Packs</a></li><li><a href="kulfis.html#sugarfree">Sugar-Free &amp; Protein</a></li></ul></div>' +
       '<div><h4>Work with us</h4><ul><li><a href="business.html">Business Enquiries</a></li><li><a href="business.html#enquiry">Partner With Us</a></li></ul></div>' +
       "<div><h4>Contact</h4><ul>" + contact.join("") + "</ul></div></div>" +
       '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + " Kulfi Shulfi. All rights reserved.</span><span>Images are for representation purposes only.</span></div></div>";
@@ -75,13 +75,13 @@
 
   /* ---------- Product cards ---------- */
   function productCard(p, tag) {
-    return '<article class="product reveal"><div class="img"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + ' kulfi" width="1000" height="667" loading="lazy"></div>' +
+    return '<article class="product reveal"><div class="img">' + (p.image ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" width="1000" height="667" loading="lazy">' : '<span class="no-photo">Photo coming soon</span>') + "</div>" +
       '<div class="body"><h3>' + esc(p.name) + "</h3>" + (p.desc ? "<p>" + esc(p.desc) + "</p>" : "") + (tag ? '<span class="tag">' + esc(tag) + "</span>" : "") + "</div></article>";
   }
   $$("[data-products]").forEach(function (el) {
     var key = el.getAttribute("data-products");
     var list = KS[key] || [];
-    el.innerHTML = list.map(function (p) { return productCard(p); }).join("");
+    el.innerHTML = list.map(function (p) { return productCard(p, key === "protein" ? "Coming soon" : ""); }).join("");
     var c = document.querySelector('[data-count="' + key + '"]');
     if (c) c.textContent = list.length + (list.length === 1 ? " flavour" : " flavours");
   });

@@ -34,9 +34,7 @@ window.KS = {
      To remove one: delete its line. */
   stick: [
     { name: "Malai",             image: "assets/img/stick/malai.jpg",             desc: "" },
-    { name: "Sugar-Free Malai",  image: "assets/img/stick/sugar-free-malai.jpg",  desc: "" },
     { name: "Kesar Pista",       image: "assets/img/stick/kesar-pista.jpg",       desc: "" },
-    { name: "Sugar-Free Kesar Pista", image: "assets/img/stick/kesar-pista.jpg", desc: "" },
     { name: "Kesar Badam",       image: "assets/img/stick/kesar-badam.jpg",       desc: "" },
     { name: "Pista",             image: "assets/img/stick/pista.jpg",             desc: "" },
     { name: "Gulkand",           image: "assets/img/stick/gulkand.jpg",           desc: "" },
@@ -51,6 +49,12 @@ window.KS = {
     { name: "Chocolate",         image: "assets/img/stick/chocolate.jpg",         desc: "" },
     { name: "Choco Almond",      image: "assets/img/stick/choco-almond.jpg",      desc: "" },
     { name: "Death by Chocolate",image: "assets/img/stick/death-by-chocolate.jpg",desc: "" }
+  ],
+
+  /* Sugar-free stick kulfis (shown as a sub-section under Stick Kulfis) */
+  sugarfree: [
+    { name: "Sugar-Free Malai",       image: "assets/img/stick/malai.jpg",       desc: "" },
+    { name: "Sugar-Free Kesar Pista", image: "assets/img/stick/kesar-pista.jpg", desc: "" }
   ],
 
   slice: [
@@ -104,9 +108,9 @@ window.KS = {
 
   /* Coming soon — protein kulfis. Set image to a photo path when you have one. */
   protein: [
-    { name: "Malai",       image: "" },
-    { name: "Kesar Pista", image: "" },
-    { name: "Chocolate",   image: "" }
+    { name: "Malai Protein Kulfi",       image: "" },
+    { name: "Kesar Pista Protein Kulfi", image: "" },
+    { name: "Chocolate Protein Kulfi",   image: "" }
   ],
 
   /* ---------- 3. STORES ----------
