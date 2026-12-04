@@ -806,3 +806,6 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 @media(max-width:900px){.stores-bleed .store-grid{grid-template-columns:1fr}.stores-bleed .bleed-photo{height:360px}}
 /* Store locator: photo on the right, locations on the left */
 .stores-bleed .bleed-text{margin-left:0;margin-right:auto}
+.stores-bleed .bleed-text{max-width:min(700px,52vw)}
+.stores-bleed .bleed-photo{width:40%}
+@media(max-width:900px){.stores-bleed .bleed-text{max-width:none}}
