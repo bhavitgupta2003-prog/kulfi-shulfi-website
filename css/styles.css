@@ -729,3 +729,13 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .dist-stats>div:last-child strong{font-size:clamp(18px,1.8vw,24px);letter-spacing:.14em;text-transform:uppercase;line-height:1.4;color:var(--plum)}
 .dist-stats span{margin-top:8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#6b5560)}
 @media(max-width:700px){.dist-stats>div+div{border-left:0;border-top:1px solid rgba(42,20,32,.18);margin-top:14px;padding-top:14px}}
+
+/* Business: distribution layout with a slot for the India map */
+.dist-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,5vw,80px);align-items:center;max-width:1360px;margin-inline:auto}
+.dist-text{text-align:left}
+.dist-text .dist-stats{justify-content:flex-start;margin-top:32px}
+.dist-text .dist-stats>div:first-child{padding-left:0}
+.dist-map{min-height:clamp(280px,32vw,460px);display:flex;align-items:center;justify-content:center;text-align:center;
+  border:1px dashed rgba(42,20,32,.3);color:rgba(42,20,32,.45);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.dist-map img{width:100%;height:auto;display:block}
+@media(max-width:900px){.dist-grid{grid-template-columns:1fr}}
