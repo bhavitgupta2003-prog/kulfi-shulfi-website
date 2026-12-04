@@ -35,7 +35,7 @@
         var cls = l[0] === "business" ? ' class="cta"' : "";
         return "<li" + cls + '><a href="' + l[1] + '"' + cur + ">" + l[2] + "</a></li>";
       }).join("") + "</ul></div>";
-    var msg = "Add Kulfi Shulfi to your menu \u2013 contact us for supply, white-label and contract manufacturing.";
+    var msg = "Your menu, your brand, our kulfi \u2013 partner with Kulfi Shulfi for supply, white-label and custom flavours.";
     var bar = document.createElement("div");
     bar.className = "announce";
     bar.innerHTML = '<a href="business.html"><div class="announce-track">' +
