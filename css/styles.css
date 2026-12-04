@@ -759,3 +759,14 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 
 /* Authentic slide: one shade darker for a more natural look */
 .hero-carousel .s-authentic .hs-photo img{filter:brightness(.82) saturate(.95) contrast(1.04)}
+
+/* Store locator: simple list of areas, each opens the shop in Google Maps */
+.store-layout{display:block}
+.store-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(32px,5vw,80px);max-width:1100px;margin-inline:auto}
+@media(max-width:800px){.store-grid{grid-template-columns:1fr}}
+.store-link{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding:22px 4px;border-bottom:1px solid rgba(42,20,32,.15);text-decoration:none;color:var(--plum);transition:.2s;position:relative;padding-right:36px}
+.store-link .sl-area{font-family:var(--serif,inherit);font-weight:700;font-size:clamp(20px,2vw,26px)}
+.store-link .sl-addr{flex-basis:100%;color:var(--muted,#6b5560);font-size:.96rem;margin-top:2px}
+.store-link .sl-go{position:absolute;right:4px;top:50%;transform:translateY(-50%);color:var(--magenta);width:22px;transition:.2s}
+.store-link:not(.is-plain):hover{color:var(--magenta);padding-left:12px}
+.store-link:not(.is-plain):hover .sl-go{right:0}

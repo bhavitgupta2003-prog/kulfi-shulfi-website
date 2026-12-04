@@ -129,10 +129,12 @@
         storeGrid.innerHTML = '<div class="empty"><h3>No stores match "' + esc(q) + '"</h3><p>Try a different area or locality.</p></div>';
       } else {
         storeGrid.innerHTML = list.map(function (s) {
-          return '<article class="store"><div class="top"><div class="pin">' + ICON.pin + "</div><div>" +
-            (s.area ? '<div class="area">' + esc(s.area) + "</div>" : "") + "<h3>" + esc(s.name) + "</h3>" +
-            (s.address ? "<address>" + esc(s.address) + "</address>" : "") + "</div></div>" +
-            (s.mapsUrl ? '<a class="btn btn-primary" href="' + esc(s.mapsUrl) + '" target="_blank" rel="noopener">Get Directions ' + ICON.arrow + "</a>" : "") + "</article>";
+          var inner = '<span class="sl-area">' + esc(s.area || s.name) + "</span>" +
+            (s.address ? '<span class="sl-addr">' + esc(s.address) + "</span>" : "") +
+            (s.mapsUrl ? '<span class="sl-go" aria-hidden="true">' + ICON.arrow + "</span>" : "");
+          return s.mapsUrl
+            ? '<a class="store-link" href="' + esc(s.mapsUrl) + '" target="_blank" rel="noopener" aria-label="' + esc((s.area || s.name) + " on Google Maps") + '">' + inner + "</a>"
+            : '<div class="store-link is-plain">' + inner + "</div>";
         }).join("");
       }
     };
