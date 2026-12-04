@@ -809,3 +809,5 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .stores-bleed .bleed-text{max-width:min(700px,52vw)}
 .stores-bleed .bleed-photo{width:40%}
 @media(max-width:900px){.stores-bleed .bleed-text{max-width:none}}
+/* Store locator: photo back on the left, list on the right */
+.stores-bleed .bleed-text{margin-left:auto;margin-right:0}
