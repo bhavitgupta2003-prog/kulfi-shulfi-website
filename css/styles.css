@@ -589,3 +589,11 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
   .hero-carousel .hs-panel{order:2}
   .hero-carousel .hs-copy{padding:24px 20px 56px}
 }
+
+/* Hero carousel: never crop the words baked into the cinematic photos */
+@media(min-width:901px){
+.hero-carousel .slides{height:auto;aspect-ratio:1700/756;min-height:0}
+}
+@media(max-width:900px){
+.hero-carousel .slide:not(:first-child) img{object-fit:contain}
+}
