@@ -636,3 +636,10 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .tiles-sec{padding-top:clamp(8px,1.5vw,20px);padding-bottom:clamp(24px,3vw,44px)}
 .tiles{gap:8px}
 .tiles-sec .rep-note{margin-top:12px}
+
+/* Cinematic slides use the same photo + magenta panel layout as slide 1 */
+.hs-title{color:#fff;font-size:clamp(2rem,3.6vw,3.3rem);line-height:1.12;text-transform:uppercase;letter-spacing:.01em;margin:0 0 28px}
+.hs-title span{display:block;color:#FFB84D}
+.hero-carousel .s-comfort .hs-photo img{object-position:0% center;transform:scale(1.18);transform-origin:left center}
+.hero-carousel .s-family .hs-photo img{object-position:100% center}
+.hero-carousel .slide .hs-copy .btn-yellow{background:var(--orange);color:#fff}
