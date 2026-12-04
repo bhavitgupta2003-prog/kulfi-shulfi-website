@@ -203,7 +203,7 @@
       dots.forEach(function (d, k) { d.classList.toggle("is-active", k === i); });
     }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
-    function start() { stop(); timer = setInterval(function () { show(i + 1); }, 5500); }
+    function start() { stop(); timer = setInterval(function () { show(i + 1); }, 2000); }
     dots.forEach(function (d, k) { d.addEventListener("click", function () { show(k); start(); }); });
     car.addEventListener("mouseenter", stop);
     car.addEventListener("mouseleave", start);
