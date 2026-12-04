@@ -575,3 +575,17 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .car-arrow:hover{background:rgba(209,23,92,.85)}
 .car-arrow.prev{left:0}.car-arrow.next{right:0}
 @media(max-width:600px){.car-arrow{width:36px;height:48px;font-size:1.1rem}}
+
+/* ---- Hero carousel: split slide + cinematic slides in one rotating banner ---- */
+.hero-carousel{line-height:normal}
+.hero-carousel .slides{aspect-ratio:auto;height:clamp(500px,calc(100svh - var(--header-h)),760px)}
+.hero-carousel .herosplit{height:100%;min-height:0}
+.hero-carousel .slide img{height:100%}
+.hero-carousel .hs-photo img{position:absolute}
+@media(max-width:900px){
+  .hero-carousel .slides{height:600px}
+  .hero-carousel .herosplit{grid-template-rows:240px 1fr}
+  .hero-carousel .hs-photo{height:auto}
+  .hero-carousel .hs-panel{order:2}
+  .hero-carousel .hs-copy{padding:24px 20px 56px}
+}
