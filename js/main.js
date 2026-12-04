@@ -32,7 +32,7 @@
       '<ul class="nav-links" id="nav-links">' +
       links.map(function (l) {
         var cur = l[0] === page ? ' aria-current="page"' : "";
-        var cls = l[0] === "stores" ? ' class="cta"' : "";
+        var cls = l[0] === "business" ? ' class="cta"' : "";
         return "<li" + cls + '><a href="' + l[1] + '"' + cur + ">" + l[2] + "</a></li>";
       }).join("") + "</ul></div>";
     var btn = $(".menu-btn", header), nav = $("#nav-links", header);
