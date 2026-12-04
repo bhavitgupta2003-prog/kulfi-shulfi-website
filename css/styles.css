@@ -855,3 +855,19 @@ body[data-page="kulfis"] .banner-split .hs-title{margin-bottom:0}
 .subsec{margin-top:36px;padding-top:0;border-top:0}
 .subsec h3{font-size:1.25rem;margin:0 0 4px;color:var(--magenta);letter-spacing:.02em}
 .subsec>p{margin:0 0 18px;font-size:.95rem}
+
+/* ===== Phones and tablets only (laptop untouched): crop the cinematic photos to their text-free part ===== */
+@media(max-width:900px){
+  .hero-carousel .slide:not(:first-child) img{object-fit:cover}
+  .hero-carousel .s-comfort .hs-photo img,
+  .hero-carousel .s-authentic .hs-photo img{
+    position:absolute;left:0;top:0;right:auto;inset:auto;height:100%;max-width:none;
+    object-fit:cover;object-position:0% 50%;transform:none}
+  /* show only the left ~57% of each photo, where the kulfi / ingredients are, never the baked-in words */
+  .hero-carousel .s-comfort .hs-photo img{width:176%}
+  .hero-carousel .s-authentic .hs-photo img{width:172%}
+}
+@media(min-width:600px) and (max-width:900px){
+  .hero-carousel .slides{height:700px}
+  .hero-carousel .herosplit{grid-template-rows:380px 1fr}
+}
