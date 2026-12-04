@@ -203,7 +203,7 @@
       dots.forEach(function (d, k) { d.classList.toggle("is-active", k === i); });
     }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
-    function start() { stop(); timer = setInterval(function () { show(i + 1); }, 3000); }
+    function start() { stop(); timer = setInterval(function () { show(i + 1); }, 5000); }
     dots.forEach(function (d, k) { d.addEventListener("click", function () { show(k); start(); }); });
     var pv = $(".car-arrow.prev", car), nx = $(".car-arrow.next", car);
     if (pv) pv.addEventListener("click", function () { show(i - 1); start(); });
