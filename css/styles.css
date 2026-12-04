@@ -651,5 +651,5 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;object-position:center 42%}
 @media(max-width:700px){body[data-page="kulfis"] .banner img{aspect-ratio:4/3;object-position:30% 40%}}
 /* Tray photo one shade darker and a little richer */
-.hero-carousel .slide:first-child .hs-photo img{filter:brightness(.9) saturate(.72) contrast(.97) sepia(.08)}
+.hero-carousel .slide:first-child .hs-photo img{filter:brightness(.9) saturate(.9) contrast(1) sepia(.04)}
 .hero-carousel .s-family .hs-photo img{object-position:center 55%}
