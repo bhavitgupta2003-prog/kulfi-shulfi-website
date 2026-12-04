@@ -645,7 +645,7 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .hero-carousel .slide .hs-copy .btn-yellow{background:var(--orange);color:#fff}
 .hero-carousel .hs-title{margin-bottom:20px}
 .hero-carousel .hs-title,.hero-carousel .hs-copy h1{margin-bottom:30px}
-.hero-carousel .s-authentic .hs-photo img{object-position:center}
+.hero-carousel .s-authentic .hs-photo img{object-position:0% center}
 
 /* Our Kulfis banner: crop the tall photo to a wide strip, keeping the words and the kulfi in view */
 body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;object-position:center 42%}
