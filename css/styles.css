@@ -804,3 +804,5 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .stores-bleed .store-split{display:block}
 .stores-bleed .store-grid{grid-template-columns:repeat(2,1fr);gap:0 28px;max-width:none;margin:0}
 @media(max-width:900px){.stores-bleed .store-grid{grid-template-columns:1fr}.stores-bleed .bleed-photo{height:360px}}
+/* Store locator: photo on the right, locations on the left */
+.stores-bleed .bleed-text{margin-left:0;margin-right:auto}
