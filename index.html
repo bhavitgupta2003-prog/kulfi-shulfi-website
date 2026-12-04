@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/img/brand/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=54">
+<link rel="stylesheet" href="css/styles.css?v=55">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Kulfi Shulfi","description":"Hand-crafted Indian kulfis made from slow-churned rabdi, with real milk, fruits and natural ingredients.","servesCuisine":"Indian"}</script>
 </head>
 <body data-page="home">
@@ -20,29 +20,30 @@
 <header id="site-header"></header>
 
 <main id="main">
-  <!-- HERO: static headline panel + rotating photo carousel -->
-  <section class="herosplit hero-static">
-    <div class="hs-photo carousel" aria-roledescription="carousel" aria-label="Kulfi Shulfi photos">
-      <div class="slides">
-        <div class="slide is-active"><img src="assets/img/brand/hero.jpg" alt="A tray of Kulfi Shulfi kulfis in assorted flavours with almonds, cashews and pistachios" width="1030" height="842" fetchpriority="high"></div>
-        <div class="slide"><img src="assets/img/cinema/comfort.jpg" alt="Kulfi being unmoulded onto a brass plate" width="1700" height="756"></div>
-        <div class="slide"><img src="assets/img/cinema/family.jpg" alt="A family enjoying kulfi together" width="1700" height="724"></div>
-      </div>
-      <span class="hs-note">Image is for representation purposes only*</span>
-      <button class="car-arrow prev" aria-label="Previous photo">&#10094;</button><button class="car-arrow next" aria-label="Next photo">&#10095;</button>
-      <div class="dots" role="tablist" aria-label="Choose photo"><button class="dot is-active" aria-label="Photo 1"></button><button class="dot" aria-label="Photo 2"></button><button class="dot" aria-label="Photo 3"></button></div>
-    </div>
-    <div class="hs-panel">
-      <div class="hs-copy">
-        <span class="hs-eyebrow">Hand-crafted &middot; Slow-churned rabdi</span>
-        <h1>The taste you remember. <span>Frozen to perfection.</span></h1>
-        <p>Authentic Indian kulfis, just like the ones from your childhood summers.</p>
-        <div class="btn-row">
-          <a class="btn btn-yellow" href="kulfis.html">Explore Our Kulfis</a>
-          <a class="btn hs-ghost" href="business.html">Partner With Us</a>
+  <!-- HERO CAROUSEL -->
+  <section class="banner carousel hero-carousel" aria-roledescription="carousel" aria-label="Kulfi Shulfi">
+    <div class="slides">
+      <div class="slide is-active">
+        <div class="herosplit">
+          <div class="hs-photo"><img src="assets/img/brand/hero.jpg" alt="A tray of Kulfi Shulfi kulfis in assorted flavours with almonds, cashews and pistachios" width="1030" height="842" fetchpriority="high"><span class="hs-note">Image is for representation purposes only*</span></div>
+          <div class="hs-panel">
+            <div class="hs-copy">
+              <span class="hs-eyebrow">Hand-crafted &middot; Slow-churned rabdi</span>
+              <h1>The taste you remember. <span>Frozen to perfection.</span></h1>
+              <p>Authentic Indian kulfis, just like the ones from your childhood summers.</p>
+              <div class="btn-row">
+                <a class="btn btn-yellow" href="kulfis.html">Explore Our Kulfis</a>
+                <a class="btn hs-ghost" href="business.html">Partner With Us</a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
+      <div class="slide"><img src="assets/img/cinema/comfort.jpg" alt="A little cold. A lot of comfort. Kulfi being unmoulded onto a brass plate" width="1700" height="756"></div>
+      <div class="slide"><img src="assets/img/cinema/family.jpg" alt="Sweet moments are meant to be shared. A family enjoying kulfi together" width="1700" height="724"></div>
     </div>
+    <button class="car-arrow prev" aria-label="Previous slide">&#10094;</button><button class="car-arrow next" aria-label="Next slide">&#10095;</button>
+    <div class="dots" role="tablist" aria-label="Choose slide"><button class="dot is-active" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div>
   </section>
 
   <!-- THE NOSTALGIA FACTORY -->
@@ -138,7 +139,7 @@
 </main>
 
 <footer id="site-footer"></footer>
-<script src="js/data.js?v=54"></script>
-<script src="js/main.js?v=54"></script>
+<script src="js/data.js?v=55"></script>
+<script src="js/main.js?v=55"></script>
 </body>
 </html>
