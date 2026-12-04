@@ -652,3 +652,4 @@ body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;obje
 @media(max-width:700px){body[data-page="kulfis"] .banner img{aspect-ratio:4/3;object-position:30% 40%}}
 /* Tray photo one shade darker and a little richer */
 .hero-carousel .slide:first-child .hs-photo img{filter:brightness(.86) saturate(1.12) contrast(1.04)}
+.hero-carousel .s-family .hs-photo img{object-position:center 55%}
