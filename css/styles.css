@@ -541,3 +541,7 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .carousel .dot{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.5);cursor:pointer;transition:.3s}
 .carousel .dot.is-active{background:#fff;width:28px;border-radius:6px}
 @media(max-width:600px){.carousel .dots{bottom:8px}.carousel .dot{width:8px;height:8px}.carousel .dot.is-active{width:20px}}
+/* Hero fills the screen under the header; no white gap before the carousel */
+.hero-photo-bg{min-height:calc(100vh - var(--header-h));min-height:calc(100svh - var(--header-h))}
+.hero + .banner{margin-top:0}
+@media(max-width:900px){.hero-photo-bg{min-height:0}}
