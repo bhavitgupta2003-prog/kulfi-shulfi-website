@@ -98,6 +98,7 @@ window.KS = {
   clients: [
     { name: "Sheraton Grand Bangalore Hotel at Brigade Gateway", logo: "assets/img/clients/sheraton-grand.jpg" },
     { name: "Hilton Garden Inn Bengaluru Embassy Manyata Business Park", logo: "assets/img/clients/hilton-garden-inn.jpg" },
+    { name: "Swiggy Instamart", logo: "assets/img/clients/swiggy-instamart.jpg" },
     { name: "NOICE", logo: "assets/img/clients/noice.jpg" }
   ],
 

@@ -811,3 +811,7 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 @media(max-width:900px){.stores-bleed .bleed-text{max-width:none}}
 /* Store locator: photo back on the left, list on the right */
 .stores-bleed .bleed-text{margin-left:auto;margin-right:0}
+.clients{max-width:1180px}
+/* Clients: four logos in one row, two-by-two on smaller screens */
+.clients{grid-template-columns:repeat(4,1fr);gap:20px;max-width:1180px}
+@media(max-width:900px){.clients{grid-template-columns:repeat(2,1fr)}}
