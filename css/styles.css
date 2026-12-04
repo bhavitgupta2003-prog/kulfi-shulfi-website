@@ -551,10 +551,3 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .hero-photo-bg .container{padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px)}
 .hero-photo{width:min(60%,1150px);object-position:left center}
 }
-/* Hero is compact; Ingredient Story follows right after it */
-@media(min-width:901px){
-.hero-photo-bg{min-height:clamp(480px,64vh,640px)}
-.hero-photo-bg .container{padding-top:clamp(28px,3.5vw,52px);padding-bottom:clamp(28px,3.5vw,52px)}
-}
-.hero + .story{padding-top:clamp(36px,5vw,64px)}
-.hero + .story + .banner{margin-top:0}
