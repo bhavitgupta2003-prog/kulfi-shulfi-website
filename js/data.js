@@ -15,7 +15,7 @@ window.KS = {
     careersFormEndpoint:  "",   // can be the same or a different endpoint (needs file-upload support for resumes)
 
     // CONTACT DETAILS — leave "" to hide. They appear in the footer.
-    email:     "",
+    email:     "bombaykulfis@gmail.com",
     phone:     "+91 9742063456",
     phone2:    "+91 9810279465",   // optional second number
     address:   "",
