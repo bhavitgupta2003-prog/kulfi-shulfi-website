@@ -9,7 +9,7 @@
   --radius:12px; --radius-sm:8px;
   --shadow:0 1px 2px rgba(36,18,25,.05),0 8px 24px rgba(36,18,25,.06);
   --shadow-lg:0 2px 4px rgba(36,18,25,.05),0 24px 48px rgba(36,18,25,.10);
-  --font-head:"Fraunces",Georgia,serif; --font-body:"DM Sans",system-ui,sans-serif;
+  --font-head:"Cormorant Garamond",Georgia,serif; --font-body:"Jost",system-ui,sans-serif;
   --pad:clamp(20px,5vw,64px); --maxw:1180px; --header-h:76px;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -302,8 +302,8 @@ textarea{min-height:140px;resize:vertical}
 .sig{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:var(--ink);transition:box-shadow .3s,border-color .3s}
 .sig:hover{box-shadow:var(--shadow-lg);border-color:transparent}
 .sig img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.sig span{display:block;padding:14px 16px 16px;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem}
-.sig small{display:block;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-top:2px}
+.sig span{display:block;padding:14px 16px 16px;font-family:var(--font-head);font-weight:600;font-size:1.05rem}
+.sig small{display:block;font-family:var(--font-body);font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-top:2px}
 .sig-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
 
 /* ---- Editorial look: tinted page, spaced uppercase serif titles ---- */
@@ -884,3 +884,21 @@ body[data-page="kulfis"] .banner-split .hs-title{margin-bottom:0}
 .badge-sym.pr{color:#2A1420}
 /* keep sub-section heading style off the product card titles */
 .subsec .product h3{font-size:1.1rem;margin:0;color:inherit;letter-spacing:normal}
+
+/* Premium type: Cormorant Garamond (headings) + Jost (body) */
+h1,h2,h3,h4{font-weight:600;letter-spacing:.005em}
+.dist-stats strong,.dist-stats>div:last-child strong{font-family:var(--font-head);font-weight:600;font-size:clamp(46px,5.2vw,72px);letter-spacing:0;text-transform:none;line-height:1;color:var(--magenta)}
+.dist-stats span{font-family:var(--font-body)}
+.dist-text .dist-stats{margin:34px 0 36px}
+.dist-text .dist-stats{flex-wrap:nowrap;justify-content:flex-start;gap:0}
+.dist-text .dist-stats>div{text-align:left;align-items:flex-start;padding:4px clamp(20px,3vw,44px)}
+.dist-text .dist-stats>div:first-child{padding-left:0}
+.dist-text .dist-stats>div+div{border-left:1px solid rgba(42,20,32,.18);border-top:0;margin-top:0}
+.dist-stats strong,.dist-stats>div:last-child strong{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.dist-stats span{font-size:12px}
+h1,h2,h3,h4{font-variant-numeric:lining-nums}
+.product h3{font-weight:700;font-size:1.22rem;letter-spacing:.01em}.subsec .product h3{font-size:1.22rem;color:var(--ink)}
+/* Three client tiles */
+.clients{grid-template-columns:repeat(3,1fr);max-width:1000px}
+@media(max-width:900px){.clients{grid-template-columns:repeat(3,1fr);gap:12px}}
+@media(max-width:600px){.clients{grid-template-columns:1fr;max-width:360px}}
