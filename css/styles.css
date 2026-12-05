@@ -640,18 +640,18 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 /* Cinematic slides use the same photo + magenta panel layout as slide 1 */
 .hs-title{color:#fff;font-size:clamp(2rem,3.6vw,3.3rem);line-height:1.12;text-transform:uppercase;letter-spacing:.01em;margin:0 0 28px}
 .hs-title span{display:block;color:#FFB84D}
-.hero-carousel .s-comfort .hs-photo img{object-position:0% center;transform:scale(1.18);transform-origin:left center}
+.hero-carousel .s-comfort .hs-photo img{object-position:center 60%;transform:none}
 .hero-carousel .s-family .hs-photo img{object-position:100% center}
 .hero-carousel .slide .hs-copy .btn-yellow{background:var(--orange);color:#fff}
 .hero-carousel .hs-title{margin-bottom:20px}
 .hero-carousel .hs-title,.hero-carousel .hs-copy h1{margin-bottom:30px}
-.hero-carousel .s-authentic .hs-photo img{object-position:0% center}
+.hero-carousel .s-authentic .hs-photo img{object-position:center 60%}
 
 /* Our Kulfis banner: crop the tall photo to a wide strip, keeping the words and the kulfi in view */
 body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;object-position:center 42%}
 @media(max-width:700px){body[data-page="kulfis"] .banner img{aspect-ratio:4/3;object-position:30% 40%}}
-/* Tray photo one shade darker and a little richer */
-.hero-carousel .slide:first-child .hs-photo img{filter:brightness(.9) saturate(.9) contrast(1) sepia(.04)}
+/* Tray photo: real photo, no filter */
+.hero-carousel .slide:first-child .hs-photo img{filter:none;object-position:center 55%}
 .hero-carousel .s-family .hs-photo img{object-position:center 55%}
 
 /* ---- Announcement strip + scalloped brand header ---- */
@@ -758,7 +758,7 @@ body[data-page="business"] #enquiry.cta-wide{margin-top:0;padding-block:0}
 .cat-nav a.active{color:var(--magenta);font-weight:800;box-shadow:inset 0 -3px 0 var(--magenta)}
 
 /* Authentic slide: one shade darker for a more natural look */
-.hero-carousel .s-authentic .hs-photo img{filter:brightness(.82) saturate(.95) contrast(1.04)}
+.hero-carousel .s-authentic .hs-photo img{filter:none}
 
 /* Store locator: simple list of areas, each opens the shop in Google Maps */
 .store-layout{display:block}
@@ -864,8 +864,8 @@ body[data-page="kulfis"] .banner-split .hs-title{margin-bottom:0}
     position:absolute;left:0;top:0;right:auto;inset:auto;height:100%;max-width:none;
     object-fit:cover;object-position:0% 50%;transform:none}
   /* show only the left ~57% of each photo, where the kulfi / ingredients are, never the baked-in words */
-  .hero-carousel .s-comfort .hs-photo img{width:176%}
-  .hero-carousel .s-authentic .hs-photo img{width:172%}
+  .hero-carousel .s-comfort .hs-photo img{width:100%;object-position:50% 60%}
+  .hero-carousel .s-authentic .hs-photo img{width:100%;object-position:50% 60%}
 }
 @media(min-width:600px) and (max-width:900px){
   .hero-carousel .slides{height:700px}
@@ -902,3 +902,6 @@ h1,h2,h3,h4{font-variant-numeric:lining-nums}
 .clients{grid-template-columns:repeat(3,1fr);max-width:1000px}
 @media(max-width:900px){.clients{grid-template-columns:repeat(3,1fr);gap:12px}}
 @media(max-width:600px){.clients{grid-template-columns:1fr;max-width:360px}}
+
+/* Partnerships photo: keep the paan kulfi plate in view */
+.bleed.left .bleed-photo[src*="paan-hero"]{object-position:50% center}
