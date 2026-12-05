@@ -645,7 +645,7 @@ img,.tile,.tile img,.sig img,.shot,.hero-single .s1 img,.mango-frame,.mango-fram
 .hero-carousel .slide .hs-copy .btn-yellow{background:var(--orange);color:#fff}
 .hero-carousel .hs-title{margin-bottom:20px}
 .hero-carousel .hs-title,.hero-carousel .hs-copy h1{margin-bottom:30px}
-.hero-carousel .s-authentic .hs-photo img{object-position:center 60%}
+.hero-carousel .s-authentic .hs-photo img{object-position:15% 60%}
 
 /* Our Kulfis banner: crop the tall photo to a wide strip, keeping the words and the kulfi in view */
 body[data-page="kulfis"] .banner img{aspect-ratio:1700/760;object-fit:cover;object-position:center 42%}
@@ -865,7 +865,7 @@ body[data-page="kulfis"] .banner-split .hs-title{margin-bottom:0}
     object-fit:cover;object-position:0% 50%;transform:none}
   /* show only the left ~57% of each photo, where the kulfi / ingredients are, never the baked-in words */
   .hero-carousel .s-comfort .hs-photo img{width:100%;object-position:50% 60%}
-  .hero-carousel .s-authentic .hs-photo img{width:100%;object-position:50% 60%}
+  .hero-carousel .s-authentic .hs-photo img{width:100%;object-position:15% 60%}
 }
 @media(min-width:600px) and (max-width:900px){
   .hero-carousel .slides{height:700px}
