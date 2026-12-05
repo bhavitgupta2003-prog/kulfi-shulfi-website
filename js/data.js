@@ -18,6 +18,7 @@ window.KS = {
     email:     "bombaykulfis@gmail.com",
     phone:     "+91 9742063456",
     phone2:    "+91 9810279465",   // optional second number
+    phone3:    "+91 9620923840",   // optional third number
     address:   "",
     instagram: "",   // full URL
     facebook:  "",
