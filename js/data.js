@@ -24,7 +24,11 @@ window.KS = {
     facebook:  "",
     youtube:   "",
     linkedin:  "",
-    whatsapp:  ""
+    whatsapp:  "",
+
+    // CHATBOT: paste your Cloudflare Worker URL here to switch on the AI assistant.
+    // While empty, the chat bubble answers from a small built-in FAQ.
+    chatEndpoint: "https://kulfi-chat.bhavit-gupta2003.workers.dev"
   },
 
   /* ---------- 2. KULFI RANGE ----------
