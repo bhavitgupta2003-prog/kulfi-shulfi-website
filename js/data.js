@@ -103,7 +103,10 @@ window.KS = {
   clients: [
     { name: "Sheraton Grand Bangalore Hotel at Brigade Gateway", logo: "assets/img/clients/sheraton-grand.jpg" },
     { name: "Hilton Garden Inn Bengaluru Embassy Manyata Business Park", logo: "assets/img/clients/hilton-garden-inn.jpg" },
-    { name: "Swiggy Instamart and NOICE", logo: "assets/img/clients/instamart-noice.jpg" }
+    { name: "Swiggy Instamart and NOICE", logo: "assets/img/clients/instamart-noice.jpg" },
+    { name: "JW Marriott Golfshire Bangalore", logo: "assets/img/clients/jw-marriott-golfshire.jpg" },
+    { name: "The Oberoi Bengaluru", logo: "assets/img/clients/the-oberoi-bengaluru.jpg" },
+    { name: "Courtyard by Marriott Bengaluru Hebbal", logo: "assets/img/clients/courtyard-hebbal.jpg" }
   ],
 
   /* Coming soon — protein kulfis. Set image to a photo path when you have one. */
